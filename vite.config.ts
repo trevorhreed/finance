@@ -4,7 +4,8 @@ import vue from '@vitejs/plugin-vue'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  base: '/finance/',
+  // Relative, so the build works both under github.io/finance/ and at the root of finance.trevorhreed.com.
+  base: './',
   plugins: [vue(), tailwindcss()],
   resolve: {
     alias: {
